@@ -56,7 +56,7 @@ AudioFiles = ULTRAKILL.wav
 ```
 
 ### RandomizeOnPlay
-Enable this feature, when calling PlayViaIndex to play a audio, it will search exist AudioClip(Preload and Play)/files fits in `AudioFiles`(Load then Play) and randomly choose one of them
+Enable this feature, when calling PlayViaIndex to play a audio, it will search exist AudioClip(Preload and Play)/files can be loaded in `AudioFiles`(Load then Play) and randomly choose one of them
 
 ### GUID
 The GUID is used to determine the config's belonging of AudioAnnouncers, but it will not effect if you force yourself choose it.
