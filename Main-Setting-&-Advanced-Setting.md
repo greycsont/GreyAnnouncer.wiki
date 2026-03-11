@@ -10,3 +10,11 @@ reduces RAM uses but more latency & IO's pressure
 
 - Preload and play: it will load all available audio to the memory, when play it will gets clip from cache then play
 reduces latency but heavily uses of RAM
+
+### Enable FFmpeg
+After enabling this, when the files are not match to unity's AudioType (tbh the code base's AudioType check is worse as fuck), it will directly throw it to FFmpeg to load it
+
+Please don't add some files without audio, that'll fuck you computer
+
+### Muffle sound when under water
+when enter the water, AudioSource will get a LowPassFilter to muffle sounds, if you don't know what that mean please go to 5-1 and fire a shot under water
