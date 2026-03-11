@@ -1,4 +1,5 @@
 The definition of a announcer folder is a folder contains a `config.ini` inside
+
 There's a example ini format:
 ```
 [General]
