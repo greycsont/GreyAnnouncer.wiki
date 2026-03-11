@@ -55,6 +55,10 @@ VolumeMultiplier = 1
 Cooldown = 3
 AudioFiles = ULTRAKILL.wav
 ```
+The GUID is used to determine the config's belonging of AudioAnnouncers, but it will not effect if you force yourself choose it.
+
+The definition of a announcer folder is a folder contains a `config.ini` inside
+
 the audioFiles should put in the same folder of config.ini, you can create a new folder and put audio in but needs to add folder path at front of audio name like `AudioFiles = .\Audios\ULTRAKILL.wav`
 
 <img width="656" height="252" alt="image" src="https://github.com/user-attachments/assets/17592951-6bb0-4a11-aeca-7e328f40ecdf" />
