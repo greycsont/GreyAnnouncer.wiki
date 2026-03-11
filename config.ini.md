@@ -61,6 +61,15 @@ Enable this feature, when calling PlayViaIndex to play a audio, it will search e
 ### GUID
 The GUID is used to determine the config's belonging of AudioAnnouncers, but it will not effect if you force yourself choose it.
 
+### Enabled
+When Enabling this, the AudioAnnouncer will avoid to play audio related to that category
+
+### Volume
+volume is in range of 0-1f, idk how to say about it but it's volume
+
+### Cooldown
+When Enabling this, after successfully played a audio, the AudioAnnouncer will refuse to play audio when gets triggered by same category
+
 ### AudioFiles
 the audioFiles should put in the same folder of config.ini, you can create a new folder and put audio in but needs to add folder path at front of audio name like `AudioFiles = .\Audios\ULTRAKILL.wav`
 
